@@ -106,3 +106,16 @@ Developed as part of a mobile application development internship project.
 **Project:** HabitTracker – Smart Habit Tracker  
 **Domain:** Mobile Application Development  
 **Technologies:** React Native, Expo, TypeScript, AsyncStorage
+## 📱 Application Screenshots
+
+### Home Screen
+mobile/screenshots/home.png
+
+### Add Habit
+mobile/screenshots/add-habit.png
+
+### Completed Habit
+mobile/screenshots/completed-habit.png
+
+### Empty State
+mobile/screenshots/empty-state.png
