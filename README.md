@@ -106,16 +106,28 @@ Developed as part of a mobile application development internship project.
 **Project:** HabitTracker – Smart Habit Tracker  
 **Domain:** Mobile Application Development  
 **Technologies:** React Native, Expo, TypeScript, AsyncStorage
+
+
 ## 📱 Application Screenshots
 
-### Home Screen
-mobile/screenshots/home.png
+The HabitTracker application provides a clean and user-friendly interface for managing daily habits, tracking progress, and maintaining consistency.
 
-### Add Habit
-mobile/screenshots/add-habit.png
+### 1. Home Screen
+Displays daily progress, total habits, completed habits, and the list of today's habits.
 
-### Completed Habit
-mobile/screenshots/completed-habit.png
+![Home Screen](screenshots/home.png)
 
-### Empty State
-mobile/screenshots/empty-state.png
+### 2. Add New Habit
+Allows users to create habits, set priorities, and choose categories such as Health, Mindfulness, Learning, Fitness, Productivity, and Sleep.
+
+![Add Habit Screen](screenshots/add-habit.png)
+
+### 3. Empty State
+Displays a helpful message and an option to add the first habit when no habits are available.
+
+![Empty State](screenshots/empty-state.png)
+
+### 4. Habit Tracking
+Users can mark habits as completed, view completion progress, and manage their daily activities.
+
+![Habit Tracking Screen](screenshots/completed-habit.png)
