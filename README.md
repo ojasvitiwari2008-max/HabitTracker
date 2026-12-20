@@ -1,6 +1,6 @@
-# HabitFlow – Smart Habit Tracker
+# HabitTracker – Smart Habit Tracker
 
-A mobile habit-tracking application built using **React Native, Expo, TypeScript, and AsyncStorage**. HabitFlow helps users create habits, track daily progress, and maintain consistency through a simple and responsive interface.
+A mobile habit-tracking application built using **React Native, Expo, TypeScript, and AsyncStorage**. HabitTracker helps users create habits, track daily progress, and maintain consistency through a simple and responsive interface.
 
 ## Features
 
@@ -62,7 +62,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 Navigate to the mobile directory:
 
 ```bash
-cd HabitFlow/mobile
+cd HabitTracker/mobile
 ```
 
 Install dependencies:
@@ -89,7 +89,7 @@ npm run typecheck
 
 ## Data Storage
 
-HabitFlow uses AsyncStorage to store habit information locally on the device. This allows users to retain their habits even after closing and reopening the application.
+HabitTracker uses AsyncStorage to store habit information locally on the device. This allows users to retain their habits even after closing and reopening the application.
 
 ## Future Improvements
 
@@ -103,6 +103,6 @@ HabitFlow uses AsyncStorage to store habit information locally on the device. Th
 
 Developed as part of a mobile application development internship project.
 
-**Project:** HabitFlow – Smart Habit Tracker  
+**Project:** HabitTracker – Smart Habit Tracker  
 **Domain:** Mobile Application Development  
 **Technologies:** React Native, Expo, TypeScript, AsyncStorage
